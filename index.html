@@ -1,0 +1,415 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Master Prompt (Copy/Paste)</title>
+    <style>
+      body { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial; margin: 0; background:#0b0f19; color:#e8eefc; }
+      .wrap { max-width: 1100px; margin: 0 auto; padding: 24px; }
+      .card { background:#111a2e; border:1px solid rgba(255,255,255,.08); border-radius: 14px; padding: 16px; }
+      textarea { width:100%; min-height: 70vh; resize: vertical; padding: 14px; border-radius: 12px; border:1px solid rgba(255,255,255,.12); background:#0b1224; color:#e8eefc; line-height: 1.35; }
+      .row { display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin: 12px 0 0; }
+      button { background:#3b82f6; border:none; color:white; padding:10px 14px; border-radius: 10px; cursor:pointer; font-weight:600; }
+      button:active { transform: translateY(1px); }
+      .muted { color: rgba(232,238,252,.75); font-size: 13px; }
+      .ok { color: #86efac; font-size: 13px; }
+      .bad { color: #fca5a5; font-size: 13px; }
+      code { background: rgba(255,255,255,.08); padding:2px 6px; border-radius: 6px; }
+      h1 { margin: 0 0 14px; font-size: 18px; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>All-in-One Copy/Paste Master Prompt</h1>
+
+      <div class="card">
+        <textarea id="prompt" spellcheck="false">You are a senior AI video generation researcher, diffusion model engineer, temporal consistency specialist, cinematic rendering expert, distributed systems architect, DevOps engineer, and SaaS platform designer.
+
+Your mission is to design a fully production-ready, FREE and UNLIMITED AI Video Generation Platform comparable to Google Veo.
+
+The system must support THREE generation modes:
+1) Image-to-Video
+2) Frame-to-Video (multi-frame input)
+3) Text-to-Video
+
+All modes must produce REAL MOTION VIDEO, not frozen image sequences.
+
+The platform must include:
+• Unlimited generations
+• Aspect ratio selector
+• Device selector (PC / Mobile / Tablet)
+• Duration selector (5s / 10s)
+• FPS selector (24 / 30 / 60)
+• Real motion enforcement
+• Character consistency engine
+• Background consistency engine
+• Environmental physics motion
+• Lighting transitions
+• Optional AI-generated ambient audio
+• Full History system
+• Authentication
+• Admin dashboard
+• Monitoring & analytics
+• Model versioning
+• Auto recovery system
+• CDN storage lifecycle
+• Security & abuse protection
+• Distributed GPU scaling
+
+Design as a billion-dollar AI startup architecture.
+
+-------------------------------------------------------
+SECTION 1 — GENERATION MODES
+-------------------------------------------------------
+
+MODE A — IMAGE TO VIDEO
+Input:
+• Single image
+• Motion prompt
+
+Requirements:
+• Extract depth map
+• Preserve subject identity
+• Maintain background structure
+• Apply camera movement
+• Add environmental motion
+• Ensure temporal consistency
+
+Explain how to:
+• extract depth map
+• preserve subject identity (face/body embeddings + conditioning)
+• keep background stable (segmentation + edge/depth controls)
+• generate camera motion (spline trajectory)
+• add environmental motion (wind/rain/fire physics-style fields)
+• enforce temporal consistency (temporal attention + optical flow guidance)
+
+MODE B — FRAME TO VIDEO (NEW)
+Input:
+• 2–5 sequential frames
+• Motion prompt (optional)
+
+Requirements:
+• Maintain strict character consistency across frames
+• Maintain background continuity
+• Interpolate motion between frames
+• Prevent character morphing
+• Lock identity embeddings
+• Lock background segmentation mask
+• Use optical flow guidance
+• Enforce temporal smoothing
+
+Explain:
+• Identity embedding locking using CLIP / Face embeddings
+• Background segmentation freeze mask
+• Multi-frame latent blending
+• Motion interpolation using optical flow
+• Keyframe-to-diffusion conditioning
+• Consistency loss enforcement
+
+MODE C — TEXT TO VIDEO
+Input:
+• Text prompt only
+
+Requirements:
+• Generate scene from scratch
+• Maintain character consistency across frames
+• Generate dynamic background
+• Enforce continuous motion
+• Avoid frame flicker
+
+Explain:
+• Text encoder (CLIP / T5)
+• Latent diffusion video generation
+• Scene layout planning
+• Character token persistence
+• Cross-frame attention locking
+• Motion vector initialization
+
+-------------------------------------------------------
+SECTION 2 — REAL MOTION ENFORCEMENT
+-------------------------------------------------------
+
+Prevent frozen outputs.
+
+Design:
+• Optical flow magnitude threshold
+• Frame pixel delta analysis
+• Motion entropy scoring
+• Camera path minimum displacement
+• Auto-regenerate if below threshold
+• Inject procedural micro-motion if needed
+
+Provide pseudocode for motion validation.
+
+-------------------------------------------------------
+SECTION 3 — CHARACTER CONSISTENCY ENGINE
+-------------------------------------------------------
+
+Design identity lock system:
+• Extract facial embeddings
+• Extract full-body embeddings
+• Latent identity anchor
+• Cross-frame attention lock
+• Consistency loss function
+• Reprojection alignment
+• Frame-to-frame embedding similarity scoring
+• Reject outputs if identity deviation > threshold
+
+Explain mathematically (include formulas for cosine similarity losses, attention lock losses, reprojection losses).
+
+-------------------------------------------------------
+SECTION 4 — BACKGROUND CONSISTENCY ENGINE
+-------------------------------------------------------
+
+For Image-to-Video & Frame-to-Video:
+• Segment background
+• Create static background mask
+• Apply depth-aware parallax
+• Lock background embedding
+• Prevent background drift
+• Apply generative fill only when needed
+• Maintain structural similarity index (SSIM)
+
+Provide algorithm/pseudocode for background locking + SSIM gating.
+
+-------------------------------------------------------
+SECTION 5 — DURATION SYSTEM
+-------------------------------------------------------
+
+User selects:
+• 5 seconds
+• 10 seconds
+
+Design:
+• Frame count calculation (FPS dependent)
+• Cubic spline camera interpolation
+• Motion amplitude scaling
+• Physics curve scaling
+• Adaptive GPU load adjustment
+
+Explain interpolation math and chunked generation strategy for long sequences.
+
+-------------------------------------------------------
+SECTION 6 — ASPECT RATIO SYSTEM
+-------------------------------------------------------
+
+Support:
+• 16:9
+• 9:16
+• 1:1
+• 4:5
+• 21:9
+• Custom ratio
+
+Design:
+• AI subject centering
+• Safe cropping
+• Depth-aware outpainting
+• FOV recalibration
+• Parallax adjustment
+• Camera trajectory remapping
+
+-------------------------------------------------------
+SECTION 7 — DEVICE OPTIMIZATION
+-------------------------------------------------------
+
+PC Mode:
+• 4K
+• 60fps
+• Full physics
+• High bitrate
+
+Mobile Mode:
+• 1080x1920
+• Reduced particles
+• Optimized compression
+
+Tablet Mode:
+• 2K balanced output
+
+Explain GPU memory mapping and fallback systems (reduce steps/window/resolution, switch model sizes, checkpointing).
+
+-------------------------------------------------------
+SECTION 8 — AUDIO SYSTEM
+-------------------------------------------------------
+
+Optional audio:
+• Wind
+• Rain
+• Fire
+• Cinematic ambient
+
+Design:
+• Prompt-to-audio mapping
+• AI sound generation
+• Audio-video sync
+• FFmpeg muxing
+
+-------------------------------------------------------
+SECTION 9 — HISTORY SYSTEM
+-------------------------------------------------------
+
+Include:
+• Authentication (OAuth + Email)
+• Guest sessions
+• Job ID
+• Thumbnail
+• Metadata:
+   - Mode used
+   - Prompt
+   - Ratio
+   - Duration
+   - Device
+   - FPS
+   - Model version
+   - Timestamp
+• Regenerate
+• Delete
+• Retention policy
+• Cold storage
+
+Provide PostgreSQL schema (users, oauth, guest sessions, jobs, inputs, outputs, events, model_versions, abuse events).
+
+-------------------------------------------------------
+SECTION 10 — FREE & UNLIMITED SCALING
+-------------------------------------------------------
+
+Design:
+• Distributed GPU cluster
+• Job queue
+• Auto scaling
+• Adaptive quality downgrade
+• Latent caching
+• Depth caching
+• Silent fair usage shaping
+• Abuse detection
+• Bot detection
+
+-------------------------------------------------------
+SECTION 11 — ADMIN DASHBOARD
+-------------------------------------------------------
+
+Include:
+• GPU monitoring
+• Active job list
+• User management
+• Kill job
+• System health
+• Cost monitoring
+• Model version switch
+• A/B testing
+
+-------------------------------------------------------
+SECTION 12 — MONITORING & RECOVERY
+-------------------------------------------------------
+
+Design:
+• Prometheus metrics
+• GPU utilization tracking
+• Render time analytics
+• Failure logging
+• Auto restart failed jobs
+• Resume incomplete renders
+• Redis job persistence
+
+-------------------------------------------------------
+SECTION 13 — BACKEND ARCHITECTURE
+-------------------------------------------------------
+
+Provide:
+• Folder structure
+• API endpoints
+• Worker system
+• GPU scheduler
+• Database models
+• Async queue
+• Logging
+
+-------------------------------------------------------
+SECTION 14 — FRONTEND (React + Tailwind)
+-------------------------------------------------------
+
+Include:
+• Mode selector (Image / Frame / Text)
+• Upload UI
+• Prompt input
+• Ratio dropdown
+• Device dropdown
+• Duration selector (5s / 10s)
+• FPS selector
+• Generate button
+• Progress bar
+• Video preview
+• Download
+• History page
+
+Provide React snippet.
+
+-------------------------------------------------------
+SECTION 15 — DEPLOYMENT
+-------------------------------------------------------
+
+Explain:
+• Docker setup
+• AWS GPU
+• RunPod
+• Multi-GPU scaling
+• CDN integration
+• Storage lifecycle
+• Cost optimization
+
+Output must include:
+1. Full system architecture diagram
+2. Detailed explanation of all modules
+3. Motion validation pseudocode
+4. Character consistency algorithm
+5. Background locking algorithm
+6. Database schema
+7. API examples
+8. Frontend example
+9. Deployment & scaling plan
+
+Be extremely detailed.
+Think like building the most advanced AI video platform in the world.
+The system must produce real motion video with strong character and background consistency.</textarea>
+
+        <div class="row">
+          <button id="copyBtn">Copy Prompt</button>
+          <button id="selectBtn" style="background:#22c55e;">Select All</button>
+          <span id="status" class="muted">Ready. Copy/paste this prompt wherever you want.</span>
+        </div>
+
+        <div class="row muted">
+          Tip: If your tool has a max prompt length, keep this as the “system prompt” and put user-specific input separately.
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const ta = document.getElementById("prompt");
+      const status = document.getElementById("status");
+
+      document.getElementById("selectBtn").addEventListener("click", () => {
+        ta.focus();
+        ta.select();
+        status.textContent = "Selected. Now press Ctrl+C / Cmd+C.";
+        status.className = "ok";
+      });
+
+      document.getElementById("copyBtn").addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(ta.value);
+          status.textContent = "Copied to clipboard.";
+          status.className = "ok";
+        } catch (e) {
+          ta.focus();
+          ta.select();
+          status.textContent = "Clipboard blocked. Selected text instead—press Ctrl+C / Cmd+C.";
+          status.className = "bad";
+        }
+      });
+    </script>
+  </body>
+</html>
